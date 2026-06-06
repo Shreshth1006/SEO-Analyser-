@@ -1,0 +1,13 @@
+# dependencies
+node_modules/
+
+# production
+build/
+
+# env files — never commit these
+.env
+.env.local
+.env.production
+
+# misc
+.DS_Store
