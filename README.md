@@ -58,3 +58,4 @@ The prompt instructs Gemini to return structured JSON with:
 - `urgencyScore` — 1 to 10
 - `urgencyReason` — brief explanation
 - `summary` — 2–3 sentence executive overview
+# SEO-Analyser-
